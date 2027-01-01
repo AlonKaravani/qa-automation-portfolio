@@ -11,6 +11,7 @@ Mechanical Practical Engineer (honors) with integration and assembly experience 
 3. **QA concepts** — Smoke, Regression after a fix, Boundary Values
 4. **SQL & API (Postman)** — verifying stored state in the database and status codes (200/400/401/423)
 5. **Automation** — login tests in code (`login.test.js`), Arrange / Act / Assert
+6. **Bug report (SauceDemo)** — checkout blocked by a last name field that does not accept typing, found by exploring as problem_user (`bug-report-saucedemo-checkout.md`)
 
 ## The automation tests
 - Wrong password → `401 Unauthorized`, no token
